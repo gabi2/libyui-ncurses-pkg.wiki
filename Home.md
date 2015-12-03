@@ -14,7 +14,9 @@ QT UI:     Application Menu YaST
 
 ncurses UI: 'yast online-update' 
 ```
-[Online Update](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-6-yast-online-update)
+openSUSE:
+[YaST Online Update](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-6-yast-online-update)
+SLES:
 [SLES docu](https://www.suse.com/documentation/sles-12/book_sle_admin/data/cha_onlineupdate_you.html)
 
 Upgrade
@@ -25,7 +27,7 @@ Perform a distribution upgrade, e.g. from openSUSE 13.2 to Leap 42.1 or follow T
 Use YaST Upgrade workflow 
 Bboot your machine and select 'Upgrade'on installation screen
 ```
-[Upgrade](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-16-upgrading-the-system-and-system-changes#sec.upgrade.yast)
+[Distribution Upgrade](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-16-upgrading-the-system-and-system-changes#sec.upgrade.yast)
 
 ```sh
 Use 'zypper dup'
