@@ -1,6 +1,6 @@
 # General overview
 
-The installation of packages is involved in several tasks, different scenarios like installing a new system, upgrade a distribution and handle individual packages. Using the appropriate YaST module and the Package Selector options meant for a specific tasks ensures the solution.  
+The installation of packages is involved in several tasks, different scenarios like installing a new system, upgrade a distribution and handle individual packages. Using the appropriate YaST module and the Package Selector options meant for a specific tasks ensures a satisfying solution.  
 
 ## Online Update
 
@@ -90,7 +90,9 @@ QT UI:     Application Menu YaST
 
 ncurses UI: 'yast online-update' 
 ```
-see https://www.suse.com/documentation/sles-12/book_sle_admin/data/cha_onlineupdate_you.html
+[Online Update](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-6-yast-online-update)
+[SLES docu](https://www.suse.com/documentation/sles-12/book_sle_admin/data/cha_onlineupdate_you.html)
+
 
 Upgrade
 -------
@@ -119,7 +121,7 @@ Use YaST Package selector UIs
  
   ncurses UI: 'yast sw_single'
 ```  
-
+[Install/Remove Software](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-5-installing-or-removing-software#sec.y2.sw.instsource)
 SLES-12 Release Notes:
      https://www.suse.com/releasenotes/x86_64/SUSE-SLES/12/#Packages
 ```sh
