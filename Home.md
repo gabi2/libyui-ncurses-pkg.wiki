@@ -1,0 +1,194 @@
+For former distributions, openSUSE13.2, SLES-12 we had several issues/bugs reported concerning the package selector UIs:
+
+- YaST Qt package selector UI has installed recommended packages for already installed packages
+  by default (bnc#902394) which led to behaviour that many unwanted packages got installed
+  -> libzypp option:  	        ignoreAlreadyRecommended, 'zypper inr'
+  -> /etc/sysconfig/yast2:	PKGMGR_REEVALUATE_RECOMMENDED (obsolete)
+
+- There wasn't a possibility to disable installation of recommended packages, i.e. the 'usual'
+  recommends, the 'weak' dependencies (boo#900853), which made it impossible e.g. to install
+  a minimal system
+  -> /etc/zypp/zypp.conf:	solver.onlyRequires
+  -> /etc/sysconfig/yast2:   	PKGMGR_RECOMMENDED  (newly added)
+
+- Qt and textmode ncurses UI read/wrote different config files and saved different values; 
+  led to inconsistent behaviour when using other UI 
+
+  -> /etc/zypp/zypp.conf: solver.allowVendorChange, solver.cleanupdepsOnRemove
+ 
+  -> related files: /etc/sysconfig/yast2, 
+                    ~/.config/YaST2/YQPackageSelector.conf (obsolete)
+
+  Details:
+  Options "Allow Vendor Change" and "Cleanup when deleting" which were saved in QT UI are not saved
+  any longer because it's not recommended to change the libyzpp default "no"  of these options.
+  They are now available as a "command" (do it once).
+   
+  -> /etc/zypp/zypp.conf:  solver.allowVendorChange	(read from UIs to get initial 
+                           solver.cleanupdepsOnRemove    value)
+  -> /etc/sysconfig/yast2: not saved, libzypp default (setting) remains untouched
+
+
+=> these issues are solved
+
+
+Online Update
+-------------
+Get updates for packages from the SUSE update repository, 
+like bug-/security-fixes for the distribution you have installed 
+on your system (e.g. openSUSE Leap42.1)
+```sh
+Use YaST Online Update
+QT UI:     Application Menu YaST
+  	      	   Online Update
+
+ncurses UI: 'yast online-update' 
+```
+see https://www.suse.com/documentation/sles-12/book_sle_admin/data/cha_onlineupdate_you.html
+
+Upgrade
+-------
+Perform a distribution upgrade, e.g. from openSUSE 13.2 to Leap 42.1 or follow Tumbleweed.
+
+```sh
+Use YaST Upgrade workflow (boot your machine and select 'Upgrade'on installation screen)
+```
+see https://activedoc.opensuse.org/book/opensuse-start-up/chapter-16-upgrading-the-system-and-system-changes#sec.upgrade.yast
+```sh
+Use 'zypper dup'
+```
+see https://discourse.nordisch.org/t/living-on-tumbleweed/379,
+https://www.suse.com/documentation/sles-12/book_sle_admin/data/sec_zypper.html
+
+
+Update/install/delete individual packages
+-----------------------------------------
+Configure your system manually by adding packages (also from external repos),
+remove unwanted ones or update certain packages.
+
+```sh
+Use YaST Package selector UIs 
+  QT UI: Application Menu YaST
+ 	       	    Install/Remove Software
+ 
+  ncurses UI: 'yast sw_single'
+```  
+
+SLES-12 Release Notes:
+     https://www.suse.com/releasenotes/x86_64/SUSE-SLES/12/#Packages
+```sh
+  2.1.1
+  When adding a module repository such as Public Cloud the graphical 
+  installer (YaST Qt UI) automatically selects recommended packages. 
+  Often this is not expected by the user.
+
+  To work around this bahavior, disable the installation of recommended 
+  packages in the installer (YaST Qt UI) or use the text-mode installer 
+  (YaST ncurses UI) that by default does not autoinstall recommended packages
+  ("Install Recommended Packages for Already Installed Packages" is deactivated).
+```
+  (Remark: bnc#902394 Qt package installation should ignore recommended packages already installed packages,
+   this QT UI behaviour is fixed in SLES-12-SP1)
+
+SLES-12-SP1 Release notes:
+      https://www.suse.com/releasenotes/x86_64/SUSE-SLES/12-SP1/
+```sh
+   3.2.2
+   YaST Qt packager UI no longer defaults to installing recommended packages
+   for already installed packages. The persistent option controlling this was
+   moved to a one-time command Extras/Install All Matching Recommended 
+   Packages. (boo#902394)
+   ```
+   (Remark: also for ncurses UI, available in menu 'Dependencies', 
+            'Install Recommended Packages for Already Installed Packages Now')   
+   ```sh
+   For newly installed packages, the weak dependencies are still installed 
+   by default, but newly this can be disabled in the UI with the option 
+   Dependencies/Install Recommended Packages (boo#900853).
+   ```
+   (Remark: for ncurses UI in menu 'Dependencies',
+            'Install Recommended Packages')
+ ```sh
+   The YaST Qt packager UI is also using the same configuration file as the
+   ncurses packager UI:
+     /etc/sysconfig/yast2     (boo#900853).
+
+   We do not recommend to disable installing recommended packages during 
+   installation unless you are trying to install a really minimal system. 
+   If you do so, make sure to review the package selection; the functionality
+   associated to patterns expects recommended packages to be installed, too, 
+   and if any of them are missing, some functionality of the patterns may 
+   not be available. 
+   (Remark: bnc#797304 don't install recommends for minimal pattern,
+            fate #318099 Possibility to install with "no recommends")
+```
+Summary 
+-------
+Current behaviour (openSUSE Leap42.1, SLES-12-SP1, Tumbleweed)
+
+Text mode (ncurses) and Qt respect same configuration files and options:
+```sh
+/etc/sysconfig/yast2        
+## Type: list(yes,no)
+## Default: "yes"
+#
+# By default the package dependencies are checked on every action (installation/update/removal)
+# done in the package selector and possible conflicts are shown immediately.
+# Set the value to "no" if you want the dependency check only onces before starting the
+# package installation/update/removal.
+PKGMGR_AUTO_CHECK="yes"
+
+## Type: list(yes,no)
+## Default: "no"
+#
+# The default is "no", i.e. the package dependencies of already installed package are
+# not checked when installing a package (only the dependencies of the new package).
+# Set this option to "yes" if you want to verify your system (check the dependencies of
+# all already installed packages).
+PKGMGR_VERIFY_SYSTEM="no"
+
+## Type: list(yes,no)
+## Default: "no"
+#
+# By default the recommended packages for already installed packages are not taken into
+# account, i.e. they are not automatically selected for installation.
+# Set this option to "yes" if you want to reevaluate which packages are recommended, e.g. to
+# get the language dependent packages for an additional language or hardware related packages
+# if the hardware has changed.
+PKGMGR_REEVALUATE_RECOMMENDED="no"
+## Type: list(yes,no)
+## Default: "yes"
+#
+# By default the package dependencies are checked on every action (installation/update/removal)
+# done in the package selector and possible conflicts are shown immediately.
+# Set the value to "no" if you want the dependency check only onces before starting the
+# package installation/update/removal.
+PKGMGR_AUTO_CHECK="yes"
+
+## Type: list(yes,no)
+## Default: "no"
+#
+# The default is "no", i.e. the package dependencies of already installed package are
+# not checked when installing a package (only the dependencies of the new package).
+# Set this option to "yes" if you want to verify your system (check the dependencies of
+# all already installed packages).
+PKGMGR_VERIFY_SYSTEM="no"
+
+## Type: list(yes,no)
+## Default: "no"
+#
+# By default the recommended packages for already installed packages are not taken into
+# account, i.e. they are not automatically selected for installation.
+# Set this option to "yes" if you want to reevaluate which packages are recommended, e.g. to
+# get the language dependent packages for an additional language or hardware related packages
+# if the hardware has changed.
+PKGMGR_REEVALUATE_RECOMMENDED="no"
+```
+
+
+https://www.suse.com/documentation/sles-12/book_sle_deployment/data/cha_y2_sw.html
+https://activedoc.opensuse.org/book/opensuse-start-up/chapter-5-installing-or-removing-software
+ 
+zypper
+------
+see https://www.suse.com/documentation/sles-12/book_sle_admin/data/sec_zypper.html
