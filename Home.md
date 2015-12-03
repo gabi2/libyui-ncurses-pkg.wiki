@@ -1,11 +1,56 @@
+# General overview
+
+The installation of packages is involved in several tasks, different scenarios like installing a new system, upgrade a distribution, install individual packages and so on. 
+
+## Online Update
+
+Get updates for packages from the SUSE update repository, 
+like bug-/security-fixes for the distribution you have installed 
+on your system (e.g. openSUSE Leap42.1)
+```sh
+Use YaST Online Update
+QT UI:     Application Menu YaST
+  	      	   Online Update
+
+ncurses UI: 'yast online-update' 
+```
+see https://www.suse.com/documentation/sles-12/book_sle_admin/data/cha_onlineupdate_you.html
+
+Upgrade
+-------
+Perform a distribution upgrade, e.g. from openSUSE 13.2 to Leap 42.1 or follow Tumbleweed.
+
+```sh
+Use YaST Upgrade workflow (boot your machine and select 'Upgrade'on installation screen)
+```
+see https://activedoc.opensuse.org/book/opensuse-start-up/chapter-16-upgrading-the-system-and-system-changes#sec.upgrade.yast
+```sh
+Use 'zypper dup'
+```
+see https://discourse.nordisch.org/t/living-on-tumbleweed/379,
+https://www.suse.com/documentation/sles-12/book_sle_admin/data/sec_zypper.html
+
+Update/install/delete individual packages
+-----------------------------------------
+Configure your system manually by adding packages (also from external repos),
+remove unwanted ones or update certain packages.
+
+```sh
+Use YaST Package selector UIs 
+  QT UI: Application Menu YaST
+ 	       	    Install/Remove Software
+ 
+  ncurses UI: 'yast sw_single'
+```  
+
 For former distributions, openSUSE13.2, SLES-12 we had several issues/bugs reported concerning the package selector UIs:
 
-- YaST Qt package selector UI has installed recommended packages for already installed packages
-  by default (bnc#902394) which led to behaviour that many unwanted packages got installed
+* YaST Qt package selector UI has installed recommended packages for already installed packages by default [bnc#902394](https://bugzilla.suse.com/show_bug.cgi?id=902394) which led to behaviour that many unwanted packages got installed.
+
   -> libzypp option:  	        ignoreAlreadyRecommended, 'zypper inr'
   -> /etc/sysconfig/yast2:	PKGMGR_REEVALUATE_RECOMMENDED (obsolete)
 
-- There wasn't a possibility to disable installation of recommended packages, i.e. the 'usual'
+* There wasn't a possibility to disable installation of recommended packages, i.e. the 'usual'
   recommends, the 'weak' dependencies (boo#900853), which made it impossible e.g. to install
   a minimal system
   -> /etc/zypp/zypp.conf:	solver.onlyRequires
