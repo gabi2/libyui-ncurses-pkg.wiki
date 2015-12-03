@@ -1,6 +1,6 @@
 # General overview
 
-The installation of packages is involved in several tasks, different scenarios like installing a new system, upgrade a distribution, install individual packages and so on. 
+The installation of packages is involved in several tasks, different scenarios like installing a new system, upgrade a distribution and handle individual packages. Using the appropriate YaST module and the Package Selector options meant for a specific tasks ensures the solution.  
 
 ## Online Update
 
