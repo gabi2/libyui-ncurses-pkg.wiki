@@ -81,38 +81,6 @@ For former distributions, openSUSE13.2, SLES-12 we had several issues/bugs repor
 
 => these issues are solved
 
-
-
-
-
-Upgrade
--------
-Perform a distribution upgrade, e.g. from openSUSE 13.2 to Leap 42.1 or follow Tumbleweed.
-
-```sh
-Use YaST Upgrade workflow (boot your machine and select 'Upgrade'on installation screen)
-```
-see https://activedoc.opensuse.org/book/opensuse-start-up/chapter-16-upgrading-the-system-and-system-changes#sec.upgrade.yast
-```sh
-Use 'zypper dup'
-```
-see https://discourse.nordisch.org/t/living-on-tumbleweed/379,
-https://www.suse.com/documentation/sles-12/book_sle_admin/data/sec_zypper.html
-
-
-Update/install/delete individual packages
------------------------------------------
-Configure your system manually by adding packages (also from external repos),
-remove unwanted ones or update certain packages.
-
-```sh
-Use YaST Package selector UIs 
-  QT UI: Application Menu YaST
- 	       	    Install/Remove Software
- 
-  ncurses UI: 'yast sw_single'
-```  
-[Install/Remove Software](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-5-installing-or-removing-software#sec.y2.sw.instsource)
 SLES-12 Release Notes:
      https://www.suse.com/releasenotes/x86_64/SUSE-SLES/12/#Packages
 ```sh
