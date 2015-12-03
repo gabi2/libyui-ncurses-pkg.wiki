@@ -5,8 +5,8 @@ The installation of packages is involved in several tasks, different scenarios l
 ## Online Update
 
 Get updates for packages from the SUSE update repository, 
-like bug-/security-fixes for the distribution you have installed 
-on your system (e.g. openSUSE Leap42.1)
+like bug-/security-fixes for the distribution installed 
+on the system (e.g. openSUSE Leap 42.1)
 ```sh
 Use YaST Online Update
 QT UI:     Application Menu YaST
@@ -21,13 +21,14 @@ Upgrade
 Perform a distribution upgrade, e.g. from openSUSE 13.2 to Leap 42.1 or follow Tumbleweed.
 
 ```sh
-Use YaST Upgrade workflow (boot your machine and select 'Upgrade'on installation screen)
+Use YaST Upgrade workflow 
+Bboot your machine and select 'Upgrade'on installation screen
 ```
 see https://activedoc.opensuse.org/book/opensuse-start-up/chapter-16-upgrading-the-system-and-system-changes#sec.upgrade.yast
 ```sh
 Use 'zypper dup'
 ```
-see https://discourse.nordisch.org/t/living-on-tumbleweed/379,
+see [Living on Tumbleweed](https://discourse.nordisch.org/t/living-on-tumbleweed/379)
 https://www.suse.com/documentation/sles-12/book_sle_admin/data/sec_zypper.html
 
 Update/install/delete individual packages
