@@ -66,6 +66,10 @@ The menu entry _Auto Check_ is also _ON_ by default which means all dependencies
 
 **2. Update a package or "All packages in list"**
 
+[Package Update](https://activedoc.opensuse.org/de/node/1068#sec.y2.sw.gtk.update)
+
+
+
 For former distributions, openSUSE13.2, SLES-12 we had several issues/bugs reported concerning the package selector UIs:
 
 * YaST Qt package selector UI has installed recommended packages for already installed packages by default [bnc#902394](https://bugzilla.suse.com/show_bug.cgi?id=902394) which led to behaviour that many unwanted packages got installed.
