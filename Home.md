@@ -51,12 +51,14 @@ The YaST Package selector is the tool for:
 ```  
 [Install/Remove Software](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-5-installing-or-removing-software#sec.y2.sw.instsource)
 
-### Detailed use cases for the YaST Software Management (Package Selector):
+#### Use cases for the YaST Software Management (Package Selector):
 
-1. Install a new package
+1. **Install a new package**
 
 When installing a new package it's usually wanted to get packages which are recommended by the newly installed one. This applies also to the "installation" of an additional language - you will get all language dependent packages.
 The installation of the so called "weak" dependencies is _ON_ by default. The Package Selector UIs offer to change the behaviour in menu _Dependencies_.
+
+The menu entry _Auto Check_ is also _ON_ by default which means all dependencies of the package selected for installation are checked immediately (e.g conflicts with other packages, additionally needed packages and the recommended packages). If this is unchecked in menu the dependencies will only be checked onces (when clicking **OK** button). 
 
  ![Dependency menu](https://github.com/gabi2/libyui-ncurses-pkg/wiki/images/dependencies.png)
 
