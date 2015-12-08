@@ -38,7 +38,7 @@ https://www.suse.com/documentation/sles-12/book_sle_admin/data/sec_zypper.html
 
 Update/install/delete individual packages
 -----------------------------------------
-Configure your system manually by adding packages (also from external repos),
+Configure your system manually by adding packages (also from external repositories),
 remove unwanted ones or update certain packages.
 
 The YaST Package selector is the tool for: 
