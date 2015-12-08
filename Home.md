@@ -54,11 +54,9 @@ The YaST Package selector is the tool for:
 
 
 Detailed use cases for Package Selector:
-
+![Dependency menu](https://github.com/gabi2/libyui-ncurses-pkg/wiki/images/dependencies.png)
 1. Install a new package
-   * 
-Related:
-* install also recommended packages, this is done by default. This means you get also useful packages installed     
+   * install also recommended packages, this is done by default. This means you get all useful packages related to the newly installed one    
 
 For former distributions, openSUSE13.2, SLES-12 we had several issues/bugs reported concerning the package selector UIs:
 
