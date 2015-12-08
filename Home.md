@@ -53,6 +53,13 @@ The YaST Package selector is the tool for:
 [Install/Remove Software](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-5-installing-or-removing-software#sec.y2.sw.instsource)
 
 
+Detailed use cases for Package Selector:
+
+1. Install a new package
+   * 
+Related:
+* install also recommended packages, this is done by default. This means you get also useful packages installed     
+
 For former distributions, openSUSE13.2, SLES-12 we had several issues/bugs reported concerning the package selector UIs:
 
 * YaST Qt package selector UI has installed recommended packages for already installed packages by default [bnc#902394](https://bugzilla.suse.com/show_bug.cgi?id=902394) which led to behaviour that many unwanted packages got installed.
