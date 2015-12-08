@@ -1,6 +1,6 @@
 # General overview
 
-The installation of packages is involved in several tasks, different scenarios like installing a new system, upgrade a distribution and handle individual packages. Using the appropriate YaST module and the Package Selector options meant for a specific tasks ensures a satisfying solution.  
+The installation of packages is involved in several tasks, means different scenarios like installing a new system, upgrade a distribution or handle individual packages. Using the appropriate YaST module resp. the options/settings meant for a specific task ensures a satisfying solution.  
 
 ## Online Update
 
@@ -138,33 +138,6 @@ Current behaviour (openSUSE Leap42.1, SLES-12-SP1, Tumbleweed)
 Text mode (ncurses) and Qt respect same configuration files and options:
 ```sh
 /etc/sysconfig/yast2        
-## Type: list(yes,no)
-## Default: "yes"
-#
-# By default the package dependencies are checked on every action (installation/update/removal)
-# done in the package selector and possible conflicts are shown immediately.
-# Set the value to "no" if you want the dependency check only onces before starting the
-# package installation/update/removal.
-PKGMGR_AUTO_CHECK="yes"
-
-## Type: list(yes,no)
-## Default: "no"
-#
-# The default is "no", i.e. the package dependencies of already installed package are
-# not checked when installing a package (only the dependencies of the new package).
-# Set this option to "yes" if you want to verify your system (check the dependencies of
-# all already installed packages).
-PKGMGR_VERIFY_SYSTEM="no"
-
-## Type: list(yes,no)
-## Default: "no"
-#
-# By default the recommended packages for already installed packages are not taken into
-# account, i.e. they are not automatically selected for installation.
-# Set this option to "yes" if you want to reevaluate which packages are recommended, e.g. to
-# get the language dependent packages for an additional language or hardware related packages
-# if the hardware has changed.
-PKGMGR_REEVALUATE_RECOMMENDED="no"
 ## Type: list(yes,no)
 ## Default: "yes"
 #
