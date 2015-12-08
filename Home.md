@@ -53,7 +53,7 @@ The YaST Package selector is the tool for:
 
 #### Use cases for the YaST Software Management (Package Selector):
 
-1. **Install a new package**
+** 1. Install a new package**
 
 When installing a new package it's usually wanted to get packages which are recommended by the newly installed one. This applies also to the "installation" of an additional language - you will get all language dependent packages.
 The installation of the so called "weak" dependencies is _ON_ by default. The Package Selector UIs offer to change the behaviour in menu _Dependencies_.
@@ -63,6 +63,8 @@ The menu entry _Auto Check_ is also _ON_ by default which means all dependencies
  ![Dependency menu](https://github.com/gabi2/libyui-ncurses-pkg/wiki/images/dependencies.png)
 
 **Hint** It's not recommended to disable installing recommended packages during a new installation unless you are trying to install a really minimal system. Make sure then to have all required packages installed.
+
+**2. Update a package or "All packages in list"**
 
 For former distributions, openSUSE13.2, SLES-12 we had several issues/bugs reported concerning the package selector UIs:
 
