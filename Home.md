@@ -60,7 +60,7 @@ The installation of the so called "weak" dependencies is _ON_ by default. The Pa
 
 **Hint** It's not recommended to disable installing recommended packages during a new installation unless you are trying to install a really minimal system. Make sure then to have all required packages installed.
 
-The menu entry _Autocheck_ is also _ON_ by default which means all dependencies of the package selected for installation are checked immediately (e.g conflicts with other packages, additionally needed packages and the recommended packages). If this is unchecked in menu, the dependencies will only be checked onces (when clicking **Accept** button). 
+The menu entry _Autocheck_ is also _ON_ by default which means all dependencies of the package selected for installation are checked immediately (e.g conflicts with other packages, additionally needed packages and the recommended packages). If this is unchecked in menu, the dependencies will only be checked once (when clicking **Accept** button). 
 How to solve the package conflicts, see https://activedoc.opensuse.org/de/node/1068#sec.y2.sw.deps.
 
  ![Dependency menu](https://github.com/gabi2/libyui-ncurses-pkg/wiki/images/dependencies.png)
@@ -69,8 +69,11 @@ The Dependency options are stored (in /etc/sysconfig/yast2), means are set accor
 
 **2. Update a package or "All packages in list"**
 
+When selecting a package for update, the package library checks all available repositories to find the newest version. In most cases it's wanted that the installed and the updated package come from same repository (either from SUSE or external repositories).
+Therefore the related option _Allow vendor change_ in _Options_ menu is OFF by default. This prevents overwriting packages installed from external repos with SUSE update packages in case the external source is disabled.
+If explicetly required the option can be checked _ON_ - but the setting isn't stored and reset to default in next run. 
 
- ![Dependency menu](https://github.com/gabi2/libyui-ncurses-pkg/wiki/images/dependencies.png)
+ ![Dependency menu](https://github.com/gabi2/libyui-ncurses-pkg/wiki/images/vendorchange.png)
 
 see also [Package Update](https://activedoc.opensuse.org/de/node/1068#sec.y2.sw.gtk.update)
 
