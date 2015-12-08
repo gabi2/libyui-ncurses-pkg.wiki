@@ -4,33 +4,34 @@ The installation of packages is involved in several tasks, means different scena
 
 ## Online Update
 
-Get updates for packages from the SUSE update repository, 
-like bug-/security-fixes for the distribution installed 
-on the system (e.g. openSUSE Leap 42.1)
+Get updates for packages from the SUSE update repository, like bug- and security-fixes for the distribution installed on the system (e.g. openSUSE Leap 42.1).
+
+Use _YaST Online Update_ for this task:
+
 ```sh
-Use YaST Online Update
 QT UI:     Application Menu YaST
   	      	   Online Update
 
 ncurses UI: 'yast online-update' 
 ```
-openSUSE:
+See openSUSE documentation:
 [YaST Online Update](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-6-yast-online-update)
-SLES:
-[SLES docu](https://www.suse.com/documentation/sles-12/book_sle_admin/data/cha_onlineupdate_you.html)
+For SLES see:
+[SLES-12 docu](https://www.suse.com/documentation/sles-12/book_sle_admin/data/cha_onlineupdate_you.html)
 
 Upgrade
 -------
 Perform a distribution upgrade, e.g. from openSUSE 13.2 to Leap 42.1 or follow Tumbleweed.
 
+Use the YaST Upgrade workflow to upgrade your system: 
 ```sh
-Use YaST Upgrade workflow 
-Bboot your machine and select 'Upgrade'on installation screen
+Boot your machine (from DVD) and select "Upgrade" on installation screen
 ```
 [Distribution Upgrade](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-16-upgrading-the-system-and-system-changes#sec.upgrade.yast)
 
+Or use the command line tool **zypper**
 ```sh
-Use 'zypper dup'
+'zypper dup'
 ```
 see [Living on Tumbleweed](https://discourse.nordisch.org/t/living-on-tumbleweed/379)
 https://www.suse.com/documentation/sles-12/book_sle_admin/data/sec_zypper.html
@@ -40,13 +41,15 @@ Update/install/delete individual packages
 Configure your system manually by adding packages (also from external repos),
 remove unwanted ones or update certain packages.
 
+The YaST Package selector is the tool for: 
+
 ```sh
-Use YaST Package selector UIs 
   QT UI: Application Menu YaST
  	       	    Install/Remove Software
  
   ncurses UI: 'yast sw_single'
 ```  
+
 [Install/Remove Software](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-5-installing-or-removing-software#sec.y2.sw.instsource)
 
 
