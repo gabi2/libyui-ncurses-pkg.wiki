@@ -45,7 +45,7 @@ The YaST Package selector is the tool for:
 
 ```sh
   QT UI: Application Menu YaST
- 	       	    Install/Remove Software
+ 	       	    Software Management
  
   ncurses UI: 'yast sw_single'
 ```  
