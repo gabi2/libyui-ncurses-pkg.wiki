@@ -49,14 +49,15 @@ The YaST Package selector is the tool for:
  
   ncurses UI: 'yast sw_single'
 ```  
+[Install/Remove Software](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-5-installing-or-removing-software#sec.y2.sw.instsource)
 
-Detailed use cases for Package Selector:
-![Dependency menu](https://github.com/gabi2/libyui-ncurses-pkg/wiki/images/dependencies.png)
+# Detailed use cases for Package Selector:
+
 1. Install a new package
 When installing a new package it's usually wanted to get additional the  packages which are recommended by the newly installed one. This applies also to the "installation" of an additional language - you will get then all language dependent packages.
 The installation of the so called "weak" dependencies is _ON_ by default. The Package Selector UIs offer to change the behaviour in menu_ Dependencies_.
 
- [Install/Remove Software](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-5-installing-or-removing-software#sec.y2.sw.instsource)
+ ![Dependency menu](https://github.com/gabi2/libyui-ncurses-pkg/wiki/images/dependencies.png)
 
 
 For former distributions, openSUSE13.2, SLES-12 we had several issues/bugs reported concerning the package selector UIs:
