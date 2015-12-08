@@ -61,6 +61,7 @@ The installation of the so called "weak" dependencies is _ON_ by default. The Pa
 **Hint** It's not recommended to disable installing recommended packages during a new installation unless you are trying to install a really minimal system. Make sure then to have all required packages installed.
 
 The menu entry _Autocheck_ is also _ON_ by default which means all dependencies of the package selected for installation are checked immediately (e.g conflicts with other packages, additionally needed packages and the recommended packages). If this is unchecked in menu, the dependencies will only be checked onces (when clicking **Accept** button). 
+How to solve the package conflicts, see https://activedoc.opensuse.org/de/node/1068#sec.y2.sw.deps.
 
  ![Dependency menu](https://github.com/gabi2/libyui-ncurses-pkg/wiki/images/dependencies.png)
 
