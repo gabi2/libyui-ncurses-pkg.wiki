@@ -51,7 +51,7 @@ The YaST Package selector is the tool for:
 ```  
 [Install/Remove Software](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-5-installing-or-removing-software#sec.y2.sw.instsource)
 
-# Detailed use cases for Package Selector:
+### Detailed use cases for the YaST Software Management (Package Selector):
 
 1. Install a new package
 When installing a new package it's usually wanted to get additional the  packages which are recommended by the newly installed one. This applies also to the "installation" of an additional language - you will get then all language dependent packages.
