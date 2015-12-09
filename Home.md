@@ -33,8 +33,8 @@ Or use the command line tool **zypper**
 ```sh
 'zypper dup'
 ```
-see [Living on Tumbleweed](https://discourse.nordisch.org/t/living-on-tumbleweed/379)
-https://www.suse.com/documentation/sles-12/book_sle_admin/data/sec_zypper.html
+See [Living on Tumbleweed](https://discourse.nordisch.org/t/living-on-tumbleweed/379)
+and [Upgrade using zypper](https://www.suse.com/documentation/sles-12/book_sle_admin/data/sec_zypper.html)
 
 Update/install/delete individual packages
 -----------------------------------------
@@ -49,7 +49,7 @@ The YaST Package selector is the tool for:
  
   ncurses UI: 'yast sw_single'
 ```  
-[Install/Remove Software](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-5-installing-or-removing-software)
+See [Install/Remove Software](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-5-installing-or-removing-software) and 
 [Using Qt Software Management](https://activedoc.opensuse.org/de/node/1068#sec.y2.sw.qt)
 
 #### Use cases for the YaST Software Management (Package Selector):
@@ -66,17 +66,17 @@ How to solve the package conflicts, see https://activedoc.opensuse.org/de/node/1
 
  ![Dependency menu](https://github.com/gabi2/libyui-ncurses-pkg/wiki/images/dependencies.png)
 
-The Dependency options are stored (in /etc/sysconfig/yast2), means are set accordingly when starting Package Selector next time (regardless whether starting Qt or text mode).
+The Dependency options are stored (in /etc/sysconfig/yast2), i.e. are set accordingly when starting Package Selector next time (regardless whether starting Qt or text mode).
 
 **2. Update a package or "All packages in list"**
 
 When selecting a package for update, the package library checks all available repositories to find the newest version. In most cases it's wanted that the installed and the updated package come from same repository (either from SUSE or external repositories).
-Therefore the related option _Allow vendor change_ in _Options_ menu is OFF by default. This prevents overwriting packages installed from external repos with SUSE update packages in case the external source is disabled.
-If explicetly required the option can be checked _ON_ - but the setting isn't stored and reset to default in next run. 
+Therefore the related option _Allow vendor change_ in _Options_ menu is _OFF_ by default. This prevents overwriting packages installed from external repos with SUSE update packages in case the external source is disabled.
+If explicitly required the option can be checked _ON_. The setting isn't stored and reset to default in next run. 
 
  ![Dependency menu](https://github.com/gabi2/libyui-ncurses-pkg/wiki/images/vendorchange.png)
 
-see also [Package Update](https://activedoc.opensuse.org/de/node/1068#sec.y2.sw.gtk.update)
+See also [Package Update](https://activedoc.opensuse.org/de/node/1068#sec.y2.sw.gtk.update)
 
 For former distributions, openSUSE13.2, SLES-12 we had several issues/bugs reported concerning the package selector UIs:
 
