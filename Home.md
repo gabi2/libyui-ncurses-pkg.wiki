@@ -81,9 +81,12 @@ See also [Package Update](https://activedoc.opensuse.org/de/node/1068#sec.y2.sw.
 
 **3. Remove a package**
 
-Removing a package from the system by default doesn't remove all depending packages because this can easily lead to package conflicts, i.e. packages required by other packages are missing.
+Removing a package from the system by default doesn't remove all depending packages because this can easily lead to a loss of packages which are still wanted on the system or even needed (in case of libraries/scripts included). The package library would delete all packages which were installed additionally (because required or recommended by the package).   
 
-If explicitly wanted, the option _Cleanup when deleting packages_ in _Options_ menu can be turned _ON_. As for the _Allow vendor change_ option the setting isn't stored.
+If explicitly wanted, the option _Cleanup when deleting packages_ in _Options_ menu can be turned _ON_.
+As for the _Allow vendor change_ option the setting isn't stored to prevent from accidental usage. 
+
+**Note** When doing a _Cleanup when deleting packages_ it the **Automatic changes ** dialog should be checked carefully to see whether still wanted packages are selected fro removal (and possible changes the status). 
 
 **4. Install recommended packages for already installed packages**
 
