@@ -34,7 +34,7 @@ Or use the command line tool **zypper**
 'zypper dup'
 ```
 See [Living on Tumbleweed](https://discourse.nordisch.org/t/living-on-tumbleweed/379)
-and [Upgrade using zypper](https://www.suse.com/documentation/sles-12/book_sle_admin/data/sec_zypper.html)
+and [Using zypper](https://www.suse.com/documentation/sles-12/book_sle_admin/data/sec_zypper.html)
 
 Update/install/delete individual packages
 -----------------------------------------
