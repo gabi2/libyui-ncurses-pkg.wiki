@@ -88,7 +88,12 @@ As for the _Allow vendor change_ option the setting isn't stored to prevent from
 
 **Note** When doing a _Cleanup when deleting packages_ it the **Automatic changes ** dialog should be checked carefully to see whether still wanted packages are selected fro removal (and possible changes the status). 
 
-**4. Install recommended packages for already installed packages**
+**4. Installation of packages for already installed packages**
+
+The scenario here mostly applies to the installation of hardware dependent packages from an external repository where e.g. new drivers are available. Adding a new repository doesn't automatically trigger a dependency solver run.
+Getting new hardware dependent packages (also applies for language packages) for packages already installed on your system has to be done explicitly by using _Install recommended packages for already installed packages_ in _Extras_ menu.
+
+   
 
 
 
