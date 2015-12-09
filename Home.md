@@ -79,13 +79,13 @@ Therefore the related option _Allow vendor change_ in _Options_ menu is _OFF_ by
 
 See also [Package Update](https://activedoc.opensuse.org/de/node/1068#sec.y2.sw.gtk.update)
 
-3. Remove a package
+**3. Remove a package**
 
 Removing a package from the system by default doesn't remove all depending packages because this can easily lead to package conflicts, i.e. packages required by other packages are missing.
 
 If explicitly wanted, the option _Cleanup when deleting packages_ in _Options_ menu can be turned _ON_. As for the _Allow vendor change_ option the setting isn't stored.
 
-4. Install recommended packages for already installed packages
+**4. Install recommended packages for already installed packages**
 
 
 
