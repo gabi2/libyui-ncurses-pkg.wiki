@@ -95,6 +95,7 @@ Getting new hardware dependent packages (also applies for language packages) for
 
    
 
+***
 
 
 
@@ -113,21 +114,22 @@ For former distributions, openSUSE13.2, SLES-12 we had several issues/bugs repor
 
 - Qt and textmode ncurses UI read/wrote different config files and saved different values; 
   led to inconsistent behaviour when using other UI 
-
-  -> /etc/zypp/zypp.conf: solver.allowVendorChange, solver.cleanupdepsOnRemove
+```sh
+-> libzypp file: 
+/etc/zypp/zypp.conf: solver.allowVendorChange, solver.cleanupdepsOnRemove
  
-  -> related files: /etc/sysconfig/yast2, 
-                    ~/.config/YaST2/YQPackageSelector.conf (obsolete)
-
-  Details:
-  Options "Allow Vendor Change" and "Cleanup when deleting" which were saved in QT UI are not saved
-  any longer because it's not recommended to change the libyzpp default "no"  of these options.
-  They are now available as a "command" (do it once).
-   
-  -> /etc/zypp/zypp.conf:  solver.allowVendorChange	(read from UIs to get initial 
-                           solver.cleanupdepsOnRemove    value)
-  -> /etc/sysconfig/yast2: not saved, libzypp default (setting) remains untouched
-
+-> YaST files: 
+/etc/sysconfig/yast2,
+~/.config/YaST2/YQPackageSelector.conf (obsolete)
+```
+Details:
+Options "Allow Vendor Change" and "Cleanup when deleting" ar enot saved any longer (were saved from QT UI) because
+it's not recommended to change the libyzpp default "no" of these options (see comment in /etc/zypp.zypp.conf).
+These options can be changed but are reset to /etc/zypp/zypp.conf setting for next run of the Package Selector.
+```sh   
+> /etc/zypp/zypp.conf:  solver.allowVendorChange, solver.cleanupdepsOnRemove
+read from UIs to get initial value, UI setting not saved here nor in /etc/sysconfig/yast2
+```
 
 => these issues are solved
 
@@ -144,8 +146,6 @@ SLES-12 Release Notes:
   (YaST ncurses UI) that by default does not autoinstall recommended packages
   ("Install Recommended Packages for Already Installed Packages" is deactivated).
 ```
-  (Remark: bnc#902394 Qt package installation should ignore recommended packages already installed packages,
-   this QT UI behaviour is fixed in SLES-12-SP1)
 
 SLES-12-SP1 Release notes:
       https://www.suse.com/releasenotes/x86_64/SUSE-SLES/12-SP1/
@@ -156,15 +156,15 @@ SLES-12-SP1 Release notes:
    moved to a one-time command Extras/Install All Matching Recommended 
    Packages. (boo#902394)
    ```
-   (Remark: also for ncurses UI, available in menu 'Dependencies', 
-            'Install Recommended Packages for Already Installed Packages Now')   
+   (For ncurses UI available in menu 'Dependencies', 'Install Recommended Packages for Already Installed Packages Now')   
+
    ```sh
    For newly installed packages, the weak dependencies are still installed 
    by default, but newly this can be disabled in the UI with the option 
    Dependencies/Install Recommended Packages (boo#900853).
    ```
-   (Remark: for ncurses UI in menu 'Dependencies',
-            'Install Recommended Packages')
+   (For ncurses UI in menu 'Dependencies', 'Install Recommended Packages')
+
  ```sh
    The YaST Qt packager UI is also using the same configuration file as the
    ncurses packager UI:
@@ -179,6 +179,7 @@ SLES-12-SP1 Release notes:
    (Remark: bnc#797304 don't install recommends for minimal pattern,
             fate #318099 Possibility to install with "no recommends")
 ```
+
 Summary 
 -------
 Current behaviour (openSUSE Leap42.1, SLES-12-SP1, Tumbleweed)
@@ -214,7 +215,9 @@ PKGMGR_VERIFY_SYSTEM="no"
 # if the hardware has changed.
 PKGMGR_REEVALUATE_RECOMMENDED="no"
 ```
-
+```sh
+/etc/zypp/zypp.conf
+```
 
 https://www.suse.com/documentation/sles-12/book_sle_deployment/data/cha_y2_sw.html
 https://activedoc.opensuse.org/book/opensuse-start-up/chapter-5-installing-or-removing-software
