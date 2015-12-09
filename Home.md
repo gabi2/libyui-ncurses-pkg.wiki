@@ -56,7 +56,7 @@ See [Install/Remove Software](https://activedoc.opensuse.org/book/opensuse-start
 
 **1. Install a new package**
 
-When installing a new package it's usually wanted to get packages which are recommended by the newly installed one. This applies also to the "installation" of an additional language - you will get all language dependent packages.
+When installing a new package it's usually wanted to get packages which are recommended by the newly installed one. This also applies to the "installation" of an additional language (selecting a language in **View** _Languages_) - you will get all language dependent packages then.
 The installation of the so called "weak" dependencies is _ON_ by default. The Package Selector UIs offer to change the behaviour in menu _Dependencies_/_Install Recommended Packages_.
 
 **Note** It's not recommended to disable the installation of recommended packages during a new installation unless you are trying to install a really minimal system. Make sure then to have all required packages installed.
@@ -70,8 +70,8 @@ The Dependency options are stored (in /etc/sysconfig/yast2), i.e. are set accord
 
 **2. Update a package or "All packages in list"**
 
-When selecting a package for update, the package library checks all available repositories to find the newest version. In most cases it's wanted that the installed and the updated package come from same repository (either from SUSE or an external repository).
-Therefore the related option _Allow vendor change_ in _Options_ menu is _OFF_ by default. This prevents overwriting packages installed from external repos with SUSE update packages in case the external source is disabled (or not available). If explicitly required the option can be turned _ON_ but the setting isn't stored and reset to default in next run.
+When selecting a package for update, the package library (the solver) checks all available repositories to find the newest version. In most cases it's wanted that the installed and the updated package come from the same repository (either from SUSE or an external repository).
+Therefore the related option _Allow vendor change_ in _Options_ menu is _OFF_ by default. This prevents overwriting packages installed from external repos with SUSE update packages in case the external source is disabled (or not available). If explicitly required the option can be turned _ON_ but the setting isn't stored and reset to default for next run.
 
 **Note** The _Allow vendor change_ option (as all dependency settings and options for the package management) is set equally in YaST Online Update because for the _update_ case a vendor change is usually not wanted. When doing an _upgrade_ a vendor change is done by default. 
 
@@ -86,7 +86,7 @@ Removing a package from the system by default doesn't remove all depending packa
 If explicitly wanted, the option _Cleanup when deleting packages_ in _Options_ menu can be turned _ON_.
 As for the _Allow vendor change_ option the setting isn't stored to prevent from accidental usage. 
 
-**Note** When doing a _Cleanup when deleting packages_ it the **Automatic changes ** dialog should be checked carefully to see whether still wanted packages are selected fro removal (and possible changes the status). 
+**Note** When doing a _Cleanup when deleting packages_ it the **Automatic changes ** dialog should be checked carefully to see whether still wanted packages are selected for removal (possibly change the package status here). 
 
 **4. Installation of packages for already installed packages**
 
