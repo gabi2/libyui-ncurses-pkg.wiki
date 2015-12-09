@@ -49,7 +49,8 @@ The YaST Package selector is the tool for:
  
   ncurses UI: 'yast sw_single'
 ```  
-[Install/Remove Software](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-5-installing-or-removing-software#sec.y2.sw.instsource)
+[Install/Remove Software](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-5-installing-or-removing-software)
+[Using Qt Software Management](https://activedoc.opensuse.org/de/node/1068#sec.y2.sw.qt)
 
 #### Use cases for the YaST Software Management (Package Selector):
 
