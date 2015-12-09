@@ -79,7 +79,18 @@ Therefore the related option _Allow vendor change_ in _Options_ menu is _OFF_ by
 
 See also [Package Update](https://activedoc.opensuse.org/de/node/1068#sec.y2.sw.gtk.update)
 
-For former distributions, openSUSE13.2, SLES-12 we had several issues/bugs reported concerning the package selector UIs:
+3. Remove a package
+
+Removing a package from the system by default doesn't remove all depending packages because this can easily lead to package conflicts, i.e. packages required by other packages are missing.
+
+If explicitly wanted, the option _Cleanup when deleting packages_ in _Options_ menu can be turned _ON_. As for the _Allow vendor change_ option the setting isn't stored.
+
+4. Install recommended packages for already installed packages
+
+
+
+
+For former distributions, openSUSE13.2, SLES-12 we had several issues/bugs reported concerning the Software Managemant UIs:
 
 * YaST Qt package selector UI has installed recommended packages for already installed packages by default [bnc#902394](https://bugzilla.suse.com/show_bug.cgi?id=902394) which led to behaviour that many unwanted packages got installed.
 
