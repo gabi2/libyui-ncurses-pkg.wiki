@@ -132,10 +132,9 @@ related file /etc/sysconfig/yast2:	PKGMGR_REEVALUATE_RECOMMENDED (obsolete)
 QT UI:
 ~/.config/YaST2/YQPackageSelector.conf (completely removed)
 ```
-Details:
-Options "Allow Vendor Change" and "Cleanup when deleting" are not saved any longer (were saved from QT UI) because
-it's not recommended to change the libyzpp default "no" of these options (see comment in /etc/zypp.zypp.conf).
-These options can be changed but are reset to /etc/zypp/zypp.conf setting for next run of the Package Selector.
+
+The options "Allow Vendor Change" and "Cleanup when deleting" are not saved any longer (were saved from QT UI) because it's not recommended to change the libyzpp default "no" of these options (see comment in etc/zypp.zypp.conf).
+These options can be changed in UIs but are reset to /etc/zypp/zypp.conf setting for next run of the Package Selector.
 
 ```sh   
 /etc/zypp/zypp.conf:  
@@ -144,8 +143,6 @@ solver.cleanupdepsOnRemove
 
 Read from UIs to get initial value, UI setting not saved here nor in /etc/sysconfig/yast2
 ```
-
-=> these issues are solved
 
 SLES-12 Release Notes:
      https://www.suse.com/releasenotes/x86_64/SUSE-SLES/12/#Packages
