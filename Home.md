@@ -46,7 +46,8 @@ The YaST Software Management (the Package Selector) is the tool for:
  
   ncurses UI: 'yast sw_single'
 ```  
-See [Install/Remove Software](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-5-installing-or-removing-software) and 
+See [Install/Remove Software](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-5-installing-or-removing-software)
+and 
 [Using Qt Software Management](https://activedoc.opensuse.org/de/node/1068#sec.y2.sw.qt)
 
 #### Use cases for the YaST Software Management:
@@ -221,11 +222,36 @@ PKGMGR_REEVALUATE_RECOMMENDED="no"
 ```
 ```sh
 /etc/zypp/zypp.conf
+##
+## EXPERTS ONLY: Per default the solver will not replace packages of
+## different vendors, unless you explicitly ask to do so. Setting this
+## option to TRUE will disable this vendor check (unless the application
+## explicitly re-enables it). Packages will then be considered based on
+## repository priority and version only. This may easily damage your system.
+##
+## CHANGING THE DEFAULT IS NOT RECOMMENDED.
+##
+## Valid values:  boolean
+## Default value: false
+##
+# solver.allowVendorChange = false
+
+##
+## EXPERTS ONLY: Cleanup when deleting packages. Whether the solver should
+## per default try to remove packages exclusively required by the ones he's
+## asked to delete.
+##
+## This option should be used on a case by case basis, enabled via
+## command line options or switches the applications offer. Changing
+## the global default on a system where unattended actions are performed,
+## may easily damage your system.
+##
+## CHANGING THE DEFAULT IS NOT RECOMMENDED.
+##
+## Valid values:  boolean
+## Default value: false
+##
+# solver.cleandepsOnRemove = false
+
 ```
 
-https://www.suse.com/documentation/sles-12/book_sle_deployment/data/cha_y2_sw.html
-https://activedoc.opensuse.org/book/opensuse-start-up/chapter-5-installing-or-removing-software
- 
-zypper
-------
-see https://www.suse.com/documentation/sles-12/book_sle_admin/data/sec_zypper.html
