@@ -30,8 +30,8 @@ Or use the command line tool **zypper**
 ```sh
 'zypper dup'
 ```
-See [Living on Tumbleweed](https://discourse.nordisch.org/t/living-on-tumbleweed/379)
-and [Using zypper](https://www.suse.com/documentation/sles-12/book_sle_admin/data/sec_zypper.html)
+See [Upgrade with zypper](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-16-upgrading-the-system-and-system-changes#sec.update.zypper) and
+[Living on Tumbleweed](https://discourse.nordisch.org/t/living-on-tumbleweed/379)
 
 Update/install/delete individual packages
 -----------------------------------------
