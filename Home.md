@@ -1,6 +1,6 @@
 # General overview
 
-The installation of packages is involved in several tasks, means different scenarios like installing a new system, upgrade a distribution or handle individual packages. Using the appropriate YaST module resp. the options/settings meant for a specific task ensures a satisfying solution.  
+The installation of packages is involved in several tasks, means different scenarios like installing a new system, upgrade a distribution or handle individual packages. Using the appropriate YaST module resp. the options/settings meant for a specific task ensures a proper solution.  
 
 ## Online Update
 
@@ -14,10 +14,7 @@ QT UI:     Application Menu YaST
 
 ncurses UI: 'yast online-update' 
 ```
-See openSUSE documentation:
 [YaST Online Update](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-6-yast-online-update)
-For SLES see:
-[SLES-12 docu](https://www.suse.com/documentation/sles-12/book_sle_admin/data/cha_onlineupdate_you.html)
 
 Upgrade
 -------
