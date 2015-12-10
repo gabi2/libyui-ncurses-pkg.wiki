@@ -76,7 +76,7 @@ The Dependency options are stored (in /etc/sysconfig/yast2), i.e. are set accord
 When selecting a package for update, the package library (the solver) checks all available repositories to find the newest version. In most cases it's wanted that the installed and the updated package come from the same repository (either from SUSE or an external repository).
 Therefore the related option _Allow vendor change_ in _Options_ menu is _OFF_ by default. This prevents overwriting packages installed from external repos with SUSE update packages in case the external source is disabled (or not available). If explicitly required, the option can be turned _ON_ but the setting isn't stored and reset to default for next run.
 
-**Note** The _Allow vendor change_ option (as all dependency settings and options for the package management) is set equally in YaST Online Update because for the _update_ case a vendor change is usually not wanted. When doing an _upgrade_ a vendor change is done by default. 
+**Note** _YaST Software Management_ and _Online Update_ equally respect the dependency settings (and related options). This means the default for the _Allow vendor change_ option is also _OFF_ by default for an online update (because changing the vendor is usually not wanted). When doing an _upgrade_, a vendor change is done by default. 
 
  ![Options menu](https://github.com/gabi2/libyui-ncurses-pkg/wiki/images/vendorchange.png)
 
