@@ -74,7 +74,7 @@ The Dependency options are stored (in /etc/sysconfig/yast2), i.e. are set accord
 **2. Update a package or "All packages in list"**
 
 When selecting a package for update, the package library (the solver) checks all available repositories to find the newest version. In most cases it's wanted that the installed and the updated package come from the same repository (either from SUSE or an external repository).
-Therefore the related option _Allow vendor change_ in _Options_ menu is _OFF_ by default. This prevents overwriting packages installed from external repos with SUSE update packages in case the external source is disabled (or not available). If explicitly required the option can be turned _ON_ but the setting isn't stored and reset to default for next run.
+Therefore the related option _Allow vendor change_ in _Options_ menu is _OFF_ by default. This prevents overwriting packages installed from external repos with SUSE update packages in case the external source is disabled (or not available). If explicitly required, the option can be turned _ON_ but the setting isn't stored and reset to default for next run.
 
 **Note** The _Allow vendor change_ option (as all dependency settings and options for the package management) is set equally in YaST Online Update because for the _update_ case a vendor change is usually not wanted. When doing an _upgrade_ a vendor change is done by default. 
 
@@ -84,7 +84,7 @@ See also [Package Update](https://activedoc.opensuse.org/de/node/1068#sec.y2.sw.
 
 **3. Remove a package**
 
-Removing a package from the system by default doesn't remove all depending packages because this can easily lead to a loss of packages which are still wanted on the system or even needed (in case of libraries/scripts included). The package library would delete all packages which were installed automatically (selected from dependency solver because required or recommended).   
+Removing a package from the system by default doesn't remove all depending packages because this can easily lead to a loss of packages which are still wanted on the system or even needed (e.g. a script is used by some application). The solver of the package library would delete all packages which were installed automatically before (because required or recommended).   
 
 If explicitly wanted, the option _Cleanup when deleting packages_ in _Options_ menu can be turned _ON_.
 As for the _Allow vendor change_ option the setting isn't stored to prevent from accidental usage. 
