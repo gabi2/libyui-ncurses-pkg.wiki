@@ -89,12 +89,12 @@ Removing a package from the system by default doesn't remove all depending packa
 If explicitly wanted, the option _Cleanup when deleting packages_ in _Options_ menu can be turned _ON_.
 As for the _Allow vendor change_ option the setting isn't stored to prevent from accidental usage. 
 
-**Note** When doing a _Cleanup when deleting packages_ it the **Automatic changes** dialog should be checked carefully to see whether still wanted packages are selected for removal (possibly change the package status here). 
+**Note** When doing a _Cleanup when deleting packages_ the **Automatic changes** dialog should be checked carefully to see whether still wanted packages are selected for removal (possibly change the package status here). 
 
 **4. Installation of packages for already installed packages**
 
 The scenario here mostly applies to the installation of hardware dependent packages from an external repository where e.g. new drivers are available. Adding a new repository doesn't automatically trigger a dependency solver run.
-Getting new hardware dependent packages (also applies for language packages) for packages already installed on your system has to be done explicitly by using _Install recommended packages for already installed packages_ in _Extras_ menu.
+Getting new hardware dependent packages (also applies for language packages) for packages already installed on your system has to be done explicitly by using _Install All Matching Recommended Packages_ in _Extras_ menu.
 
  ![Extras menu](https://github.com/gabi2/libyui-ncurses-pkg/wiki/images/install_rec_for_already_inst.png)
  
