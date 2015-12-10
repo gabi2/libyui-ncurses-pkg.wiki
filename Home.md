@@ -57,6 +57,9 @@ See [Install/Remove Software](https://activedoc.opensuse.org/book/opensuse-start
 **1. Install a new package**
 
 When installing a new package it's usually wanted to get packages which are recommended by the newly installed one. This also applies to the "installation" of an additional language (selecting a language in **View** _Languages_) - you will get all language dependent packages.
+
+![View Languages](https://github.com/gabi2/libyui-ncurses-pkg/wiki/images/languages.png)
+
 The installation of the so called "weak" dependencies is _ON_ by default. The Package Selector UIs offer to change the behaviour in menu _Dependencies_/_Install Recommended Packages_.
 
 **Note** It's not recommended to disable the installation of recommended packages during a new installation unless you are trying to install a really minimal system. Make sure then to get all required packages installed.
