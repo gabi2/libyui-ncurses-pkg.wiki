@@ -96,6 +96,7 @@ As for the _Allow vendor change_ option the setting isn't stored to prevent from
 The scenario here mostly applies to the installation of hardware dependent packages from an external repository where e.g. new drivers are available. Adding a new repository doesn't automatically trigger a dependency solver run.
 Getting new hardware dependent packages (also applies for language packages) for packages already installed on your system has to be done explicitly by using _Install recommended packages for already installed packages_ in _Extras_ menu.
 
+ ![Extras menu](https://github.com/gabi2/libyui-ncurses-pkg/wiki/images/ ![Dependency menu](https://github.com/gabi2/libyui-ncurses-pkg/wiki/images/vendorchange.png).png)
    
 
 ***
