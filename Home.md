@@ -41,7 +41,7 @@ Update/install/delete individual packages
 Configure your system manually by adding packages (also from external repositories),
 remove unwanted ones or update certain packages.
 
-The YaST Package selector is the tool for: 
+The YaST Software Management (the Package Selector) is the tool for: 
 
 ```sh
   QT UI: Application Menu YaST
@@ -52,7 +52,7 @@ The YaST Package selector is the tool for:
 See [Install/Remove Software](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-5-installing-or-removing-software) and 
 [Using Qt Software Management](https://activedoc.opensuse.org/de/node/1068#sec.y2.sw.qt)
 
-#### Use cases for the YaST Software Management (Package Selector):
+#### Use cases for the YaST Software Management:
 
 **1. Install a new package**
 
@@ -99,7 +99,9 @@ Getting new hardware dependent packages (also applies for language packages) for
  ![Extras menu](https://github.com/gabi2/libyui-ncurses-pkg/wiki/images/install_rec_for_already_inst.png)
  
 
-All settings described above are also available in text mode UI, all together located in _Dependencies_ menu.
+## Text mode (ncurses) UI related info
+
+All settings described above are available in text mode UI, all together located in _Dependencies_ menu.
 
 ![Text mode Dependencies menu](https://github.com/gabi2/libyui-ncurses-pkg/wiki/images/ncurses_dependencies.png)
 ***
