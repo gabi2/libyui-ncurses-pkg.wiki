@@ -78,7 +78,7 @@ Therefore the related option _Allow vendor change_ in _Options_ menu is _OFF_ by
 
 **Note** The _Allow vendor change_ option (as all dependency settings and options for the package management) is set equally in YaST Online Update because for the _update_ case a vendor change is usually not wanted. When doing an _upgrade_ a vendor change is done by default. 
 
- ![Dependency menu](https://github.com/gabi2/libyui-ncurses-pkg/wiki/images/vendorchange.png)
+ ![Options menu](https://github.com/gabi2/libyui-ncurses-pkg/wiki/images/vendorchange.png)
 
 See also [Package Update](https://activedoc.opensuse.org/de/node/1068#sec.y2.sw.gtk.update)
 
@@ -96,12 +96,9 @@ As for the _Allow vendor change_ option the setting isn't stored to prevent from
 The scenario here mostly applies to the installation of hardware dependent packages from an external repository where e.g. new drivers are available. Adding a new repository doesn't automatically trigger a dependency solver run.
 Getting new hardware dependent packages (also applies for language packages) for packages already installed on your system has to be done explicitly by using _Install recommended packages for already installed packages_ in _Extras_ menu.
 
- ![Extras menu](https://github.com/gabi2/libyui-ncurses-pkg/wiki/images/ ![Dependency menu](https://github.com/gabi2/libyui-ncurses-pkg/wiki/images/vendorchange.png).png)
-   
-
+ ![Extras menu](https://github.com/gabi2/libyui-ncurses-pkg/wiki/images/install_rec_for_already_inst.png)
+ 
 ***
-
-
 
 For former distributions, openSUSE13.2, SLES-12 we had several issues/bugs reported concerning the Software Managemant UIs:
 
