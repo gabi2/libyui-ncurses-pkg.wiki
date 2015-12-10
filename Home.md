@@ -94,10 +94,14 @@ As for the _Allow vendor change_ option the setting isn't stored to prevent from
 **4. Installation of packages for already installed packages**
 
 The scenario here mostly applies to the installation of hardware dependent packages from an external repository where e.g. new drivers are available. Adding a new repository doesn't automatically trigger a dependency solver run.
-Getting new hardware dependent packages (also applies for language packages) for packages already installed on your system has to be done explicitly by using _Install All Matching Recommended Packages_ in _Extras_ menu.
+Getting new hardware dependent packages (also applies for language packages) for packages already installed on your system has to be done manually by using _Install All Matching Recommended Packages_ in _Extras_ menu.
 
  ![Extras menu](https://github.com/gabi2/libyui-ncurses-pkg/wiki/images/install_rec_for_already_inst.png)
  
+
+All settings described above are also available in text mode UI, all together located in _Dependencies_ menu.
+
+![Text mode Dependencies menu](https://github.com/gabi2/libyui-ncurses-pkg/wiki/images/ncurses_dependencies.png)
 ***
 
 For former distributions, openSUSE13.2, SLES-12 we had several issues/bugs reported concerning the Software Managemant UIs:
