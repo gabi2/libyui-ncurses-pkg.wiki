@@ -107,7 +107,8 @@ All settings, options, actions described above are also available in text mode U
 For former distributions, openSUSE13.2, SLES-12 we had several issues/bugs reported concerning the Software Managemant UIs:
 
 * YaST Qt package selector UI has installed recommended packages for already installed packages by default [bnc#902394](https://bugzilla.suse.com/show_bug.cgi?id=902394) which led to behaviour that many unwanted packages got installed.
-**Solution:** let the _libzypp_ default unchanged (don't install recommended packages for already installed packages) for YaST, don't offer (and save) an option for "Install packages for already installed packages" but add an extra action (command) for this task (which correlates to 'zypper inr').
+
+**Solution:** Let the _libzypp_ default unchanged (don't install recommended packages for already installed packages) for YaST. Offer the possibility to "Install packages for already installed packages" as an action (which correlates to command 'zypper inr'), do not store the setting.
 
 ```sh
 related libzypp option:  	ignoreAlreadyRecommended
