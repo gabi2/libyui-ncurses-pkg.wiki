@@ -177,4 +177,4 @@ PKGMGR_RECOMMENDED="yes"
 # solver.cleandepsOnRemove = false
 
 ```
-**Note** Respect libzypp settings for these options when starting Qt UI is fixed in libyui-qt-pkg-2.45.6.  
+**Note** Respecting the libzypp settings for these options when starting Qt UI is fixed in libyui-qt-pkg-2.45.6.  
