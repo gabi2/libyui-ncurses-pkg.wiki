@@ -10,9 +10,7 @@ libzypp option:  	ignoreAlreadyRecommended
 /etc/sysconfig/yast2:	PKGMGR_REEVALUATE_RECOMMENDED (obsolete/removed)
 ```
 
-* There wasn't a possibility to disable installation of recommended packages, i.e. the 'usual'
-  recommends, the 'weak' dependencies (boo#900853), which made it impossible e.g. to install
-  a minimal system.
+* There wasn't a possibility to disable the installation of recommended packages, the 'weak' dependencies (boo#900853), which made it impossible to install a minimal system.
 
 **Solution:** Add an option "Install recommended packages" and save the setting in /etc/sysconfig/yast2
 
