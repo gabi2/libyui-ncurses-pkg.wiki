@@ -113,8 +113,9 @@ All settings, options, actions described above are also available in text mode U
 
 On openSUSE Leap42.1, Tumbleweed, SLES-12-SP1 the text mode and the Qt UI of the Software Management share configuration files and options:
 
+'/etc/sysconfig/yast2'        
+
 ```sh
-/etc/sysconfig/yast2        
 ## Type: list(yes,no)
 ## Default: "yes"
 #
@@ -140,8 +141,9 @@ PKGMGR_VERIFY_SYSTEM="no"
 PKGMGR_RECOMMENDED="yes"
 ```
 
+'/etc/zypp/zypp.conf'
+
 ```sh
-/etc/zypp/zypp.conf
 ##
 ## EXPERTS ONLY: Per default the solver will not replace packages of
 ## different vendors, unless you explicitly ask to do so. Setting this
