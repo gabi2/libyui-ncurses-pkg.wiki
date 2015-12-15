@@ -102,6 +102,10 @@ Installation of new hardware dependent packages (also applies for language packa
 All settings, options, actions described above are also available in text mode UI, all together located in _Dependencies_ menu.
 
 ![Text mode Dependencies menu](https://github.com/gabi2/libyui-ncurses-pkg/wiki/images/ncurses_dependencies.png)
+
+**Hint** The YaST gtk front end isn't supported any longer, see https://github.com/yast/yast-yast2/commit/54939c5367a9068f9e0bc2348746d6966cbdc016
+
+
 ***
 
 For former distributions, openSUSE13.2, SLES-12 we had several issues/bugs reported concerning the Software Managemant UIs:
