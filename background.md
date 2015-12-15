@@ -28,8 +28,8 @@ QT UI:
 ~/.config/YaST2/YQPackageSelector.conf (completely removed)
 ```
 
-The options "Allow Vendor Change" and "Cleanup when deleting" are not saved any longer (were saved from QT UI) because it's not recommended to change the libyzpp default "no" of these options (see comment in etc/zypp.zypp.conf).
-These options can be changed in UIs but are reset to /etc/zypp/zypp.conf setting for next run of the Package Selector.
+The options "Allow Vendor Change" and "Cleanup when deleting" are not saved any longer (were saved from QT UI) because it's not recommended to change the libyzpp default "no" of these options (see comment in /etc/zypp/zypp.conf).
+These options can be changed in UIs but are reset to zypp.conf settings for next run of the Package Selector.
 
 ```sh   
 /etc/zypp/zypp.conf:  solver.allowVendorChange, solver.cleanupdepsOnRemove
