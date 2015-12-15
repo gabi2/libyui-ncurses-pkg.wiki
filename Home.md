@@ -140,11 +140,9 @@ The options "Allow Vendor Change" and "Cleanup when deleting" are not saved any 
 These options can be changed in UIs but are reset to /etc/zypp/zypp.conf setting for next run of the Package Selector.
 
 ```sh   
-/etc/zypp/zypp.conf:  
-solver.allowVendorChange
-solver.cleanupdepsOnRemove
-
-Read from UIs to get initial value, UI setting not saved here nor in /etc/sysconfig/yast2
+/etc/zypp/zypp.conf:  solver.allowVendorChange, solver.cleanupdepsOnRemove
+                      read from UIs to get initial value
+UI settings aren't saved here nor in /etc/sysconfig/yast2
 ```
 
 SLES-12 Release Notes:
