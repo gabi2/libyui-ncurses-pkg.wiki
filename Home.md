@@ -22,7 +22,7 @@ Perform a distribution upgrade, e.g. from openSUSE 13.2 to Leap 42.1 or follow T
 
 Use the YaST Upgrade workflow to upgrade your system: 
 ```sh
-Boot your machine (from DVD) and select 'Upgrade' on installation screen
+Boot your machine (from DVD) and choose 'Upgrade' on installation screen
 ```
 [Distribution Upgrade](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-16-upgrading-the-system-and-system-changes#sec.upgrade.yast)
 
