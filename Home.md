@@ -105,6 +105,7 @@ All settings, options, actions described above are also available in text mode U
 
 **Hint** The YaST gtk front end isn't supported any longer, see https://github.com/yast/yast-yast2/commit/54939c5367a9068f9e0bc2348746d6966cbdc016
 
+More details about background (previously reported bugs, solutions) are available here:  https://github.com/gabi2/libyui-ncurses-pkg/wiki/background 
 
 ***
 
