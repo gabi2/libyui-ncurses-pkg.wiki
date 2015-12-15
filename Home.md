@@ -111,14 +111,15 @@ For former distributions, openSUSE13.2, SLES-12 we had several issues/bugs repor
 **Solution:** Let the _libzypp_ default unchanged (don't install recommended packages for already installed packages) for YaST. Offer the possibility to "Install packages for already installed packages" as an action (which correlates to command 'zypper inr'), do not store the setting.
 
 ```sh
-related libzypp option:  	ignoreAlreadyRecommended
+libzypp option:  	ignoreAlreadyRecommended
 
-related file /etc/sysconfig/yast2:	PKGMGR_REEVALUATE_RECOMMENDED (obsolete)
+/etc/sysconfig/yast2:	PKGMGR_REEVALUATE_RECOMMENDED (obsolete/removed)
 ```
 
 * There wasn't a possibility to disable installation of recommended packages, i.e. the 'usual'
   recommends, the 'weak' dependencies (boo#900853), which made it impossible e.g. to install
   a minimal system.
+
 **Solution:** Add an option "Install recommended packages" and save the setting in /etc/sysconfig/yast2
 
 ```sh
@@ -127,6 +128,7 @@ related file /etc/sysconfig/yast2:	PKGMGR_REEVALUATE_RECOMMENDED (obsolete)
 ```
 - Qt and textmode ncurses UI read/wrote different config files and saved different values; 
   led to inconsistent behaviour when using other UI.
+
 **Solution:** Use /etc/sysconfig/yast2 for Qt and ncurses UI
 ```sh
 /etc/sysconfig/yast2
