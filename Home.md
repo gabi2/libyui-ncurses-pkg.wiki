@@ -1,10 +1,10 @@
 # General overview
 
-The installation of packages is involved in several tasks, means different scenarios like installing a new system, upgrade a distribution or handle individual packages. Using the appropriate YaST module resp. the options/settings meant for a specific task ensures a proper solution.  
+The installation of packages is involved in several tasks, means different scenarios like installing a new system, upgrade a distribution or handle individual packages. Using the appropriate YaST module resp. the option meant for a specific task ensures a proper solution.  
 
 ## Online Update
 
-Get updates for packages from the SUSE update repository, like bug- and security-fixes for the distribution installed on the system (e.g. openSUSE Leap 42.1).
+Get updates for packages from the SUSE update repository, like bug- and security-fixes for the distribution installed on the system.
 
 Use _YaST Online Update_ for this task:
 
